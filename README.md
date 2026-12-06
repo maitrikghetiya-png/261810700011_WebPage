@@ -6,3 +6,8 @@
 
 **About:** CodeQuest is a sample event webpage created using HTML and CSS to demonstrate webpage structure, event cards, text formatting and CSS styling.
 
+## Screenshots
+
+- Screenshot 1: Event page layout
+- Screenshot 2: Event page styling
+- Screenshot 3: Final event page preview
