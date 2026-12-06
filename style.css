@@ -1,0 +1,122 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+#main-header {
+    background-color: #0F410B;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 20px 40px;
+}
+
+#svg {
+    width: 100px;
+    height: 80px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    text-transform: uppercase;
+}
+
+#main-content {
+    width: 80%;
+    margin: auto;
+}
+
+
+h2 {
+    color: rgb(15, 65, 11);
+    text-align: center;
+    text-decoration: underline;
+}
+
+h3 {
+    color: hsl(120, 70%, 20%);
+}
+
+
+#mid {
+    text-align: center;
+    padding: 15px;
+}
+
+
+#events {
+    text-align: center;
+}
+
+.best {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.event-card {
+    border: 2px solid #0F410B;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 15px;
+    flex: 1;
+    min-width: 180px;
+}
+
+
+#contact {
+    text-align: center;
+}
+
+#contact ul {
+    list-style: none;
+    padding: 0;
+    display: inline-block;
+    text-align: left;
+}
+
+#contact li {
+    border-left: 3px solid #0F410B;
+    padding: 8px;
+    margin: 8px;
+}
+
+#contact i {
+    margin-right: 10px;
+    color: #0F410B;
+}
+
+
+.buttons {
+    text-align: center;
+    margin: 20px;
+}
+
+button {
+    padding: 1em 1.5em;
+    border-radius: 10px;
+    border: none;
+    background-color: #0F410B;
+    color: white;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #287A20;
+}
+
+
+footer {
+    background-color: #0F410B;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
